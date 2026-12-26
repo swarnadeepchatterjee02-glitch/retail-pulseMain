@@ -4,6 +4,11 @@ resources:
     retail_pulse_job:
       name: retail_pulse_job
       max_concurrent_runs: 1
+
+      email_notifications:
+        on_failure:
+          - YOUR_EMAIL@gmail.com
+
       schedule:
         quartz_cron_expression: "0 0 9 * * ?"
         timezone_id: America/New_York
