@@ -8,4 +8,4 @@ resources:
       continuous: false
       libraries:
         - file:
-            path: ../src/pipeline/retail_pipeline.py
+            path: ../source/pipeline/retail_pipeline.py
