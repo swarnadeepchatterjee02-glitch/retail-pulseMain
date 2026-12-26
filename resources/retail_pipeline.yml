@@ -3,7 +3,7 @@ resources:
     retail_pulse_pipeline:
       name: retail_pulse_pipeline
       catalog: workspace
-      schema: retail_pulse
+      schema: retail_pulse_dev
       serverless: true
       continuous: false
       libraries:
