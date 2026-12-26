@@ -1,7 +1,14 @@
+
 resources:
   jobs:
     retail_pulse_job:
       name: retail_pulse_job
+      max_concurrent_runs: 1
+      schedule:
+        quartz_cron_expression: "0 0 9 * * ?"
+        timezone_id: America/New_York
+        pause_status: UNPAUSED
+
       tasks:
         - task_key: generate_orders
           notebook_task:
