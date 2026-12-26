@@ -8,7 +8,7 @@
 from datetime import datetime, timezone
 from pyspark.sql import functions as F
 
-CATALOG, SCHEMA = "workspace", "retail_pulse"
+CATALOG, SCHEMA = "workspace", "retail_pulse_dev"
 
 
 def T(name):
